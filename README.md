@@ -1,0 +1,1 @@
+I learned more about subqueries and tried to push myself on nesting them.  I think the hardest thing was making sure my GROUP BY and those things were correct, I had a couple errors where I was grouping by something that made sense in my head, but not to the program, so I had to do some more learning on that as a refresher.
